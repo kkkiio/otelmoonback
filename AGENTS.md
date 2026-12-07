@@ -7,6 +7,7 @@
 ```text
 .
 ├── otelmoonback.mbt          # 公共 API、请求状态及观测生命周期
+├── route_workaround.mbt      # 路由模板 workaround API 与存储键
 ├── otelmoonback_test.mbt     # native 真实 HTTP / WebSocket 集成测试
 ├── pkg.generated.mbti       # moon info 生成的公共接口
 ├── moon.work                # workspace 成员：根库与 examples/basic
